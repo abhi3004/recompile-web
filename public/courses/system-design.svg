@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <rect width="240" height="180" fill="#c3dcff"/>
+  <defs>
+    <g id="node">
+      <path fill="#181818" d="M-26 2H27V31L1 44-26 30Z"/>
+      <path fill="#fffdf6" d="M-26 1 0 14V41L-26 28Z"/>
+      <path fill="#fffdf6" d="M-26 1 1-12 27 1 0 14Z"/>
+      <path fill="none" d="M-26 14 0 27"/>
+      <path stroke="#fffdf6" d="M1 27 25 15"/>
+      <g fill="#181818" stroke="none">
+        <circle cx="-20" cy="11" r="2"/>
+        <circle cx="-20" cy="24" r="2"/>
+      </g>
+      <path stroke-width="1.5" d="M-14 14-6 18M-14 27-6 31"/>
+      <path stroke-linecap="round" d="M-9 2-2-1.5M-3 5 4 1.5M3 8 10 4.5"/>
+    </g>
+  </defs>
+  <g stroke="#181818" stroke-width="2" stroke-linejoin="round">
+    <!-- Isometric circuit paths -->
+    <g fill="none" stroke-linecap="round">
+      <path stroke-width="5" d="M49 54 120 89 191 54M48 124 120 89 192 124"/>
+      <path stroke-width="3" d="M71 44 120 20 169 44M71 136 120 160 169 136"/>
+      <path stroke-width="3" d="M43 65 30 72V99L47 108M197 65 210 72V99L193 108"/>
+    </g>
+    <g fill="#fffdf6">
+      <circle cx="120" cy="20" r="5"/>
+      <circle cx="120" cy="160" r="5"/>
+      <circle cx="30" cy="86" r="5"/>
+      <circle cx="210" cy="86" r="5"/>
+    </g>
+    <use href="#node" x="52" y="35"/>
+    <use href="#node" x="187" y="35"/>
+    <use href="#node" x="52" y="106"/>
+    <use href="#node" x="187" y="106"/>
+    <path fill="#181818" d="M82 76H158V107L120 126 82 107Z"/>
+    <path fill="#ffef52" d="M82 75 120 94V121L82 102Z"/>
+    <path fill="#ffef52" d="M82 75 120 56 158 75 120 94Z"/>
+    <path fill="#181818" stroke="none" d="M120 61Q121 73 146 75Q121 76 120 89Q119 76 94 75Q119 73 120 61Z"/>
+    <path stroke-width="3" stroke-linecap="round" d="M90 89 102 95M90 96 102 102"/>
+    <g fill="#ffef52" stroke="none">
+      <circle cx="143" cy="97" r="2.5"/>
+      <circle cx="150" cy="93.5" r="2.5"/>
+    </g>
+  </g>
+</svg>

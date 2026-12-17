@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <rect width="240" height="180" fill="#fff7ab"/>
+  <g stroke="#181818" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" transform="translate(-3 0) rotate(-19 113 90)">
+    <!-- Grip and end cap -->
+    <path fill="#181818" d="M67 103H89L95 135Q96 139 91 142L79 144Z"/>
+    <path fill="#fffdf6" d="M60 99H83L89 139Q90 144 86 144H74Q70 144 69 139Z"/>
+    <path fill="none" d="M72 117 75 134"/>
+    <path fill="#181818" d="M40 69H63V106H39C22 106 22 69 40 69Z"/>
+    <path fill="#fffdf6" d="M48 66H74V109H48C34 109 34 66 48 66Z"/>
+    <path fill="none" d="M46 80H62M45 87H61M46 94H62"/>
+    <!-- Horn body and collar -->
+    <path fill="#fffdf6" d="M67 65Q106 64 139 31V143Q106 111 67 110C51 110 51 65 67 65Z"/>
+    <path fill="#181818" d="M63 64H73C58 67 58 108 73 111H63C48 111 48 64 63 64Z"/>
+    <path fill="none" d="M82 73Q99 70 109 64"/>
+    <path fill="#181818" d="M75 110Q115 112 140 144V135Q108 112 75 110Z"/>
+    <ellipse cx="138" cy="87" rx="28" ry="57" fill="#181818"/>
+    <ellipse cx="144" cy="87" rx="28" ry="57" fill="#fffdf6"/>
+    <ellipse cx="144" cy="87" rx="21" ry="49" fill="#bfb6ff"/>
+    <path fill="#181818" d="M144 38C117 38 115 131 144 136C127 123 126 52 144 38Z"/>
+    <path fill="#fffdf6" d="M125 73H145V101H125Q122 87 125 73Z"/>
+    <ellipse fill="#181818" cx="145" cy="87" rx="6" ry="14"/>
+    <!-- Three sound bursts -->
+    <path fill="#181818" d="M177 68 194 49 201 57 181 73ZM182 85 207 81 207 92 182 90ZM177 106 181 101 201 116 194 124Z"/>
+  </g>
+</svg>

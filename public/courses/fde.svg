@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180">
+  <rect width="240" height="180" fill="#c4baff"/>
+  <g stroke="#181818" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" transform="matrix(1 .32 0 1 43 108)">
+    <path fill="#181818" d="M4 22 55-25 166-25 117 22Z"/>
+    <!-- The lid, with inset ribbed lining -->
+    <path fill="#181818" d="M50-48V-104L59-114Q63-117 70-117H149Q157-117 157-109V-51L148-42Z"/>
+    <rect fill="#fffdf6" x="50" y="-109" width="98" height="69" rx="8"/>
+    <rect fill="#d4e5ff" x="56" y="-103" width="86" height="58" rx="4"/>
+    <path fill="none" stroke-width="1.4" d="M63-78V-94H79M85-94H113M120-94H135V-57"/>
+    <path fill="#fffdf6" d="M50-86V-102Q50-109 57-109H72V-101H60V-86ZM126-109H141Q148-109 148-102V-86H139V-101H126Z"/>
+    <!-- Base -->
+    <path fill="#fffdf6" d="M0 0 50-49H148L98 0Z"/>
+    <path fill="#181818" d="M8-3 50-44H140L98-3Z"/>
+    <path fill="#fffdf6" d="M0 0H98V20H5Q0 20 0 15Z"/>
+    <path fill="#181818" d="M98 0 148-49V-31Q148-28 144-24L98 20Z"/>
+    <!-- Two rack units -->
+    <path fill="#fffdf6" d="M10-41 40-71H121L91-41Z"/>
+    <path fill="#181818" d="M91-41 121-71V-31L91-2Z"/>
+    <path stroke="#fffdf6" d="M99-40 114-55M99-35 114-50M99-20 114-35M99-15 114-30"/>
+    <path stroke-width="3.5" d="M31-51 41-61M39-51 49-61M47-51 57-61M55-51 65-61"/>
+    <path fill="#ffeb62" d="M76-50 87-61H99L88-50Z"/>
+    <g id="server">
+      <rect fill="#fffdf6" x="10" y="-41" width="81" height="20" rx="2"/>
+      <rect fill="#181818" x="15" y="-36" width="48" height="10" rx="2"/>
+      <g fill="#fffdf6" stroke="none">
+        <circle cx="21" cy="-31" r="1.7"/>
+        <circle cx="27" cy="-31" r="1.7"/>
+        <circle cx="33" cy="-31" r="1.7"/>
+      </g>
+      <circle cx="72" cy="-31" r="3.4" fill="#ffeb62" stroke-width="1.5"/>
+      <circle cx="82" cy="-31" r="3.4" fill="#9deac8" stroke-width="1.5"/>
+    </g>
+    <use href="#server" y="20"/>
+    <path fill="#fffdf6" d="M8-4H19V9H8ZM79-4H90V9H79Z"/>
+    <path stroke-width="6" fill="none" d="M32 10V25Q32 27 35 27H62Q65 27 65 24V10"/>
+    <path d="M105 0 139-33M105 6 139-27" stroke="#fffdf6" stroke-width="1.6"/>
+    <!-- Power lead -->
+    <path fill="none" stroke-width="5" d="M19-11C-18-11-26-26-11-45"/>
+    <g transform="translate(-11 -45) rotate(32)">
+      <path stroke-width="3" d="M-6-18V-32M6-18V-32"/>
+      <path fill="#181818" d="M-11-20H11V-8L5-3V2H-5V-3L-11-8Z"/>
+      <rect fill="#ffeb62" x="-12" y="-23" width="24" height="16" rx="3"/>
+      <path d="M-5-18H5M-5-13H5" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

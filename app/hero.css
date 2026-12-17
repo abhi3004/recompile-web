@@ -1,0 +1,392 @@
+header {
+  background: linear-gradient(#fffefa 38%, #e6f2ff);
+  color: #17263b;
+  text-align: center;
+  padding: 24px 4% 36px;
+  overflow: hidden;
+}
+
+header button {
+  background: #17263b;
+  color: white;
+}
+strong span,
+h1 i {
+  color: #295ae4;
+}
+h1 {
+  font-size: clamp(44px, 6vw, 98px);
+  margin: clamp(52px, 5vw, 84px) auto 23px;
+  line-height: 1.02;
+  text-wrap: balance;
+  outline: none;
+}
+.typing-start {
+  white-space: nowrap;
+}
+h1.long-title {
+  font-size: clamp(44px, 4.85vw, 86px);
+}
+header p {
+  font-size: 18px;
+  color: #46556a;
+  max-width: 550px;
+  text-wrap: balance;
+  margin: 0 auto 20px;
+}
+.action,
+.actions,
+.progress,
+.caption,
+#choices {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.action {
+  min-height: 52px;
+}
+#lesson,
+.next {
+  background: #2855db;
+  box-shadow: 0 4px 0 #14338c;
+  padding: 14px 26px;
+  text-wrap: balance;
+}
+#lesson span {
+  margin-left: 8px;
+}
+.progress,
+#note {
+  font: 14px/1.6 monospace;
+  color: #2b466b;
+}
+.progress span {
+  display: flex;
+  gap: 5px;
+}
+.progress i {
+  width: 24px;
+  height: 5px;
+  background: #d7e2f3;
+  border-radius: 3px;
+}
+.progress .current {
+  background: #3869ff;
+}
+.progress .done {
+  background: #24815c;
+}
+#scene {
+  max-width: 1020px;
+  margin: 12px auto;
+  position: relative;
+}
+#scene svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+  position: relative;
+}
+#scene::before {
+  content: "";
+  position: absolute;
+  inset: 0 -30%;
+  background: radial-gradient(#7696bd66 1px, transparent 1.35px) center/20px 20px;
+  mask-image: radial-gradient(ellipse, #000, transparent 72%);
+  pointer-events: none;
+}
+#play {
+  background: transparent;
+  color: #234376;
+  padding: 5px 12px;
+  border: 1px solid #a4bbdc;
+  font-size: 13px;
+}
+.controls {
+  scroll-margin-block: 24px;
+}
+#question {
+  font-weight: 600;
+  max-width: 760px;
+  color: #17263b;
+  margin-bottom: 14px;
+}
+#choices button {
+  background: #fff;
+  color: #17263b;
+  border: 1px solid #95b1d9;
+  padding: 12px 20px;
+}
+#choices button:hover {
+  border-color: #2855db;
+  color: #2855db;
+}
+#choices button.retry {
+  color: #903b12;
+  background: #ffefde;
+  border-color: #cd7a43;
+}
+#hint {
+  max-width: 620px;
+  margin: 12px auto 0;
+  color: #7d3512;
+  text-wrap: balance;
+}
+#solution b {
+  color: #126642;
+}
+#solution p {
+  margin: 6px auto 16px;
+  font-size: 16px;
+  max-width: 600px;
+}
+.related {
+  color: #234376;
+  background: none;
+  padding: 12px;
+  font-size: 15px;
+}
+.related:hover {
+  text-decoration: underline;
+  box-shadow: none;
+}
+header :focus-visible:not(h1) {
+  outline: 3px solid #2855db;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  h1,
+  h1.long-title {
+    font-size: clamp(36px, 8.8vw, 57px);
+  }
+  h1 i {
+    display: inline-block;
+    margin-top: 5px;
+  }
+  header p {
+    max-width: 370px;
+    font-size: 16px;
+  }
+  #scene {
+    margin: 22px -2% 18px;
+  }
+  .caption {
+    flex-direction: column;
+    gap: 8px;
+  }
+  #note {
+    font-size: 12px;
+  }
+  #play {
+    min-height: 44px;
+    padding-inline: 18px;
+  }
+  #choices {
+    gap: 8px;
+    flex-direction: column;
+  }
+  #choices button {
+    width: min(360px, 100%);
+  }
+  .actions {
+    gap: 6px;
+  }
+  #lesson {
+    padding-inline: 18px;
+  }
+}
+
+/* Keep the full headline in flow so wrapping stays fixed during typing. */
+@media (prefers-reduced-motion: no-preference) {
+  .round {
+    --lead: 600ms;
+    --ai-start: calc(var(--lead) + var(--letters) * var(--step) + 180ms);
+    --ai-duration: 550ms;
+    --puzzle-start: calc(var(--ai-start) + var(--ai-duration) + 350ms);
+  }
+  .typed-letter {
+    --at: calc(var(--lead) + var(--index) * var(--step));
+    animation: reveal 1ms steps(1) var(--at) backwards;
+  }
+  .typing-start,
+  .typed-letter {
+    position: relative;
+  }
+  .typing-start::after,
+  .typed-letter::after {
+    content: "";
+    position: absolute;
+    left: calc(100% + 0.05em);
+    top: 0.13em;
+    height: 0.87em;
+    width: 0.04em;
+    background: #295ae4;
+    opacity: 0;
+    animation: caret var(--step) steps(1) var(--at) forwards;
+  }
+  .typing-start::after {
+    animation: caret 300ms steps(1) 2 alternate;
+  }
+  .typed-letter:last-of-type::after {
+    animation-duration: 240ms;
+  }
+  h1 i {
+    animation: reveal var(--ai-duration) ease-out var(--ai-start) backwards;
+  }
+  .challenge {
+    animation: reveal 500ms ease-out var(--puzzle-start) backwards;
+  }
+}
+@keyframes caret {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    visibility: hidden;
+  }
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* The idle diagrams loop until a question opens. A solution plays once. */
+#scene {
+  --wait: var(--puzzle-start, 0s);
+}
+#scene.still * {
+  animation-play-state: paused;
+}
+.walker,
+.passage {
+  offset-rotate: 0deg;
+}
+.walker {
+  animation: travel 6s ease-in-out var(--wait) infinite;
+}
+.bot {
+  animation: hover-bot 1.6s ease-in-out var(--wait) infinite alternate;
+}
+.packet {
+  animation: send 3.45s linear calc(var(--wait) + var(--lag)) infinite backwards;
+}
+#scene:not(.solved) .message-block {
+  animation: fill-block 6s ease-out calc(var(--wait) + var(--lag)) infinite;
+}
+@keyframes fill-block {
+  0%,
+  32%,
+  100% {
+    fill: #c1d6ff;
+  }
+  17% {
+    fill: #92b6ff;
+  }
+}
+.paper {
+  animation: scan 3s ease-in-out calc(var(--wait) + var(--lag)) infinite;
+}
+.counter {
+  fill: #2855db;
+}
+.solved .bot,
+.solved .paper {
+  animation: none;
+}
+.solved .walker,
+.passage {
+  offset-distance: 100%;
+  animation: travel 1.35s ease-in-out var(--lag, 0s) backwards;
+}
+.solved .packet {
+  opacity: 0;
+  animation: deliver 1.2s linear var(--lag) backwards;
+}
+.solved .counter {
+  animation: reveal 350ms ease-out 900ms backwards;
+}
+.solved .history {
+  transform: scaleX(0);
+  animation: compress 850ms ease-in-out backwards;
+}
+.solved .recent {
+  animation: slide 850ms ease-in-out backwards;
+}
+.summary-tile {
+  animation: reveal 300ms ease-out 780ms backwards;
+}
+@keyframes travel {
+  0%,
+  6% {
+    offset-distance: 0%;
+  }
+  94%,
+  100% {
+    offset-distance: 100%;
+  }
+}
+@keyframes hover-bot {
+  to {
+    transform: translateY(-8px);
+  }
+}
+@keyframes send {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  60%,
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes deliver {
+  from {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  to {
+    stroke-dashoffset: -100;
+    opacity: 1;
+  }
+}
+@keyframes scan {
+  0%,
+  40%,
+  100% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(-5px);
+  }
+}
+@keyframes compress {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.16);
+  }
+}
+@keyframes slide {
+  from {
+    translate: var(--movement) 0;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #scene.solved * {
+    animation: none;
+  }
+}

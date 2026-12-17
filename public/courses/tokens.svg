@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" fill="#bfb6ff"/>
+  <defs>
+    <g id="row">
+      <rect width="5" height="4" rx=".8"/>
+      <rect x="6" width="5" height="4" rx=".8"/>
+      <rect x="12" width="5" height="4" rx=".8"/>
+      <rect x="18" width="5" height="4" rx=".8"/>
+      <rect x="24" width="5" height="4" rx=".8"/>
+      <rect x="30" width="5" height="4" rx=".8"/>
+      <rect x="36" width="5" height="4" rx=".8"/>
+    </g>
+  </defs>
+  <g stroke="#181818" stroke-linejoin="round" stroke-width="1.15">
+    <path fill="#181818" d="M29 83 63 65 113 91Q116 93 112 95L80 111 67 111Z"/>
+    <path fill="#181818" d="M49 17 52 15Q54 14 57 16L102 40Q106 42 106 47V90L102 92 49 64Z"/>
+    <path fill="#fffdf6" d="M49 64V20Q49 15 54 18L99 42Q103 44 103 49V92Z"/>
+    <path fill="#fff8bd" stroke-width=".8" d="M52 62V21L100 47V87Z"/>
+    <g transform="matrix(1 .53 0 1 76 54)" stroke="none" fill="#181818">
+      <path id="spokes" d="M-2.4-16H2.4V16H-2.4ZM-17-2.4H17V2.4H-17Z"/>
+      <use href="#spokes" transform="rotate(45)"/>
+    </g>
+    <path fill="#eae7df" d="M16 81 49 64 104 91V94L71 111Q68 113 65 111L18 86Q16 85 16 81Z"/>
+    <path fill="#fffdf6" d="M18 79 49 62 104 91 71 108Q68 110 65 108L18 83Q14 81 18 79Z"/>
+    <g transform="matrix(1 .535 -1 .535 49 65)" stroke-width=".7" fill="#faf7ef">
+      <use href="#row"/>
+      <use href="#row" y="5"/>
+      <use href="#row" y="10"/>
+      <rect y="15" width="7" height="4" rx="1"/>
+      <rect x="8" y="15" width="25" height="4" rx="1"/>
+      <rect x="34" y="15" width="7" height="4" rx="1"/>
+      <rect x="12" y="21" width="17" height="7" rx="1"/>
+    </g>
+  </g>
+</svg>
